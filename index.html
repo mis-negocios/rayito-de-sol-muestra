@@ -7,17 +7,17 @@
 <link rel="icon" href="data:,">
 <title>Rayito de Sol — Jarciería · Limpieza y Plásticos</title>
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mis-negocios.github.io/rayito-de-sol/">
+  <meta property="og:url" content="https://mis-negocios.github.io/rayito-de-sol-muestra/">
   <meta property="og:title" content="Rayito de Sol — Jarciería · Limpieza y Plásticos">
   <meta property="og:description" content="Tu jarciería de confianza en Granjas San Pablo de las Salinas: artículos de limpieza, líquidos a granel, plásticos, perfumería y más.">
-  <meta property="og:image" content="https://mis-negocios.github.io/rayito-de-sol/portada.jpg">
+  <meta property="og:image" content="https://mis-negocios.github.io/rayito-de-sol-muestra/portada.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Logotipo de Rayito de Sol y foto del local">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Rayito de Sol — Jarciería · Limpieza y Plásticos">
   <meta name="twitter:description" content="Tu jarciería de confianza en Granjas San Pablo de las Salinas: artículos de limpieza, líquidos a granel, plásticos, perfumería y más.">
-  <meta name="twitter:image" content="https://mis-negocios.github.io/rayito-de-sol/portada.jpg">
+  <meta name="twitter:image" content="https://mis-negocios.github.io/rayito-de-sol-muestra/portada.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
@@ -761,7 +761,7 @@ body.vista-categoria .catalogo-inicio,body.vista-busqueda .catalogo-inicio{displ
       <ul>
         <li>📍 Pensamiento 99, Granjas San Pablo de las Salinas, Tultitlán, Edo. de México</li>
         <li>🕘 Lun–Sáb 9:00–18:00 · Dom 9:00–14:00</li>
-        <li><a href="https://wa.me/525632082782" target="_blank" rel="noopener">💬 WhatsApp: 56 3208 2782</a></li>
+        <li><a href="#" target="_blank" rel="noopener">💬 WhatsApp</a></li>
       </ul>
     </div>
     <div>
@@ -822,12 +822,12 @@ body.vista-categoria .catalogo-inicio,body.vista-busqueda .catalogo-inicio{displ
       <div class="transferencia-panel" id="transferenciaPanel" hidden>
         <p class="checkout-title">Datos para tu transferencia</p>
         <div class="dato-transferencia">
-          <span class="dato-texto"><span class="dato-etiqueta">Nombre</span><span class="dato-valor" id="transferenciaNombre">María Soledad Jiménez</span></span>
-          <button type="button" class="copiar-btn" data-copiar="María Soledad Jiménez">Copiar</button>
+          <span class="dato-texto"><span class="dato-etiqueta">Nombre</span><span class="dato-valor" id="transferenciaNombre">—</span></span>
+          <button type="button" class="copiar-btn" data-copiar="—">Copiar</button>
         </div>
         <div class="dato-transferencia">
           <span class="dato-texto"><span class="dato-etiqueta">Número de cuenta</span><span class="dato-valor" id="transferenciaNumero">7229 6901 3769 0214 48</span></span>
-          <button type="button" class="copiar-btn" data-copiar="722969013769021448">Copiar</button>
+          <button type="button" class="copiar-btn" data-copiar="—">Copiar</button>
         </div>
         <p class="transferencia-aviso" role="note">Recuerda mandar tu comprobante de pago para preparar tu pedido</p>
         <button type="button" class="ya-lo-hice-btn" id="btnYaLoHice">Ya lo hice</button>
@@ -1754,8 +1754,8 @@ function cartCountTotal(){
    pedido en la hoja MiComisión (puente) y se abre el WhatsApp de la TIENDA
    con el pedido listo. El registro nunca bloquea ni rompe el WhatsApp:
    si el puente falla, el pedido se abre igual y el error solo queda en consola. */
-var PUENTE_URL = "https://script.google.com/macros/s/AKfycbz_OO3Z9CAwwMrrP_QtlodDsD-GBksSmkQO5NEeEXPsHAuwRw-sg9Bn0eHgxoxBQKGF/exec";
-var WA_TIENDA = "525570843843"; /* número real de la tienda */
+var PUENTE_URL = "";
+var WA_TIENDA = ""; /* muestra: botones inactivos, sin número */
 var COMISION_LIQUIDOS_PCT = 10; /* % cuando el pedido es solo líquidos o mezclado */
 var COMISION_OTROS_FIJA = 5; /* $ fijos cuando el pedido es solo de otros productos */
 var COMISION_MEZCLADO_FIJA = 3; /* $ fijos por los otros productos en pedido mezclado */
@@ -1871,8 +1871,8 @@ cargarDatosCliente();
    «Pagar ahora» despliega los datos de transferencia copiables y el
    aviso de mandar el comprobante. No se capturan datos de tarjeta.
    «Ya lo hice» abre el WhatsApp de la tienda con el resumen del pedido. */
-var TRANSFERENCIA_NOMBRE = "María Soledad Jiménez";
-var TRANSFERENCIA_NUMERO = "722969013769021448";
+var TRANSFERENCIA_NOMBRE = "—";
+var TRANSFERENCIA_NUMERO = "—";
 function copiarTexto(texto, btn){
   function listo(){
     if(btn){ var antes = btn.textContent; btn.textContent = "✓ Copiado"; setTimeout(function(){ btn.textContent = antes; }, 1500); }
@@ -1945,7 +1945,7 @@ function confirmarPagoTransferencia(){
   var lines = lineasPedido(datos, "Pago por transferencia.");
   lines[0] = "Hola Rayito de Sol, ya he pagado, paso a recoger";
   registrarPedido(datos, "transferencia, comprobante por WhatsApp");
-  window.open("https://wa.me/" + WA_TIENDA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+  window.open("#" + WA_TIENDA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
   vaciarCarritoTrasPedido();
 }
 
@@ -1954,7 +1954,7 @@ function enviarPedido(pago){
   if(!datos) return;
   registrarPedido(datos, "efectivo al recoger");
   var lines = lineasPedido(datos, "Pago en efectivo al recoger.");
-  window.open("https://wa.me/" + WA_TIENDA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+  window.open("#" + WA_TIENDA + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
   vaciarCarritoTrasPedido();
 }
 
@@ -2372,5 +2372,5 @@ renderCart();
 })();
 </script>
 
-</body>
+<style>button:disabled{opacity:1;cursor:default}[aria-disabled="true"]{cursor:default}</style><script>/* Muestra: botones de accion inactivos (WhatsApp, pedido, carrito y llamada) */(function(){var s="#openCart,#openCartDetail,#pAdd,#clearCart,[data-add],[data-dec],[data-inc],.add-btn,.wa-btn,#btnPagarAlLlegar,#btnPagarAhora,#btnYaLoHice,[data-copiar],[data-qty-inc],[data-qty-dec],a[href='#']";function off(){document.querySelectorAll(s).forEach(function(el){el.setAttribute("aria-disabled","true");if(el.tagName==="BUTTON"){el.disabled=true;}if(el.tagName==="A"){el.removeAttribute("href");el.removeAttribute("target");}});document.querySelectorAll("[data-qty-input]").forEach(function(el){el.disabled=true;el.setAttribute("aria-disabled","true");});var c=document.getElementById("cartCount");if(c&&c.textContent!=="0"){c.textContent="0";}}function block(e){if(e.target.closest&&e.target.closest(s)){e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();return false;}}document.addEventListener("click",block,true);off();new MutationObserver(off).observe(document.body,{childList:true,subtree:true});})();</script></body>
 </html>
